@@ -61,6 +61,9 @@ dependencies {
 
     // Redis
     implementation 'org.springframework.boot:spring-boot-starter-data-redis-reactive'
+
+    // H2 chỉ dùng khi test
+    testRuntimeOnly 'com.h2database:h2'
 }
 
 
