@@ -41,7 +41,8 @@ public class SecurityConfig {
                         ).permitAll()
                         .pathMatchers(
                                 "/actuator/health",
-                                "/actuator/info"
+                                "/actuator/info",
+                                "/actuator/prometheus"
                         ).permitAll()
                         .anyExchange().authenticated()
                 )
